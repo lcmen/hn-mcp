@@ -16,7 +16,7 @@ end
 
 group :test do
   gem "minitest", "~> 5.27"
-  gem "webmock", "~> 3.42"
+  gem "webmock", "~> 4.0"
 end
 
 group :development, :test do
