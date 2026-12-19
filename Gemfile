@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "3.4.4"
+ruby "3.4.13"
 
 gem "activesupport", "~> 8.1", require: false
 gem "fast-mcp", "~> 1.6.0", require: "fast_mcp"
